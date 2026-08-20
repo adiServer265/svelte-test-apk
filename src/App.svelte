@@ -107,7 +107,7 @@
           <p>No tasks found here.</p>
           <p class="text-xs">Your device cache is clean!</p>
         </div>
-      {- else}
+      {:else}
         {#each filteredTasks as task (task.id)}
           <div class="group flex items-center justify-between bg-slate-950/60 border border-slate-800/80 p-3 rounded-xl hover:border-slate-700 transition">
             
